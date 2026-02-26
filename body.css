@@ -1,0 +1,30 @@
+div{
+    margin: auto 25%;
+    background-color: beige;
+    border-radius: 25px;
+}
+.class{
+    padding: 50px;
+    margin: auto 50px;
+    border-radius: 25px;
+    background-color: white;
+    height: 100%;
+    width: 70%;
+}
+p{
+    color: grey;
+}
+h5{
+    color: grey;
+}
+.do{
+    color: green;
+}
+button{
+    background-color: green;
+    width: 85%;
+    margin: auto 50px;
+    border-radius: 5px;
+    height: 45px;
+    color: white;
+}
